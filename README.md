@@ -1,3 +1,6 @@
+Pre order Piaf on : [livingmechanisms.com](https://livingmechanisms.com/)
+
+
 # Piaf PLM
 
 A hardware product lifecycle management (PLM) tool that keeps parts, assembly steps, wiring, prices and engineering decisions in Git. Edit JSON and Markdown, then inspect the result in a local 3D viewer.
