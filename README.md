@@ -4,6 +4,13 @@ A hardware product lifecycle management (PLM) tool that keeps parts, assembly st
 
 The included [Piaf air quality monitor](examples/piaf/) has 28 parts, two assembly revisions and eight wiring harnesses. The example uses fictional orders, anonymous suppliers and rounded estimates. Its cost totals are illustrative.
 
+## Explore the hardware
+
+- [KiCad motherboard](examples/piaf/pcb/piaf_motherboard/) · [USB-C](examples/piaf/pcb/piaf_usbc/) · [Buttons](examples/piaf/pcb/piaf_buttons/) · [Panel](examples/piaf/pcb/piaf_panel/)
+- [PCB generators](examples/piaf/pcb/) · [FreeCAD generator](examples/piaf/cad/build_piaf_cad.py) · [V13 STEP and STL files](examples/piaf/cad/exports/V13/)
+
+See the [hardware guide](examples/piaf/README.md) for regeneration instructions, dependencies and prototype limitations. The hardware example is for local evaluation only.
+
 ## Run locally
 
 Use Node.js 24 or later. No dependency installation or account is required.
@@ -38,7 +45,7 @@ Set `PLM_ROOT` to your own directory, for example `PLM_ROOT=./my-product node sr
 
 ## Prototype limits
 
-The Piaf example contains detailed geometry and component information for inspection. It omits production CAD, board layouts, fabrication packages and firmware. Its manifest verifies the two included CSV files only.
+The Piaf example contains detailed geometry and component information for inspection. It omits fabrication packages, supplier records and firmware. Its manifest verifies the two included CSV files only.
 
 Run `pnpm collisions -- --tol 0.25` to inspect V13. The prototype has eight known clearance alerts around the midframe and zero hard collisions. The collision command and `pnpm verify` exit with a failure while these alerts remain. The tolerance simulation also flagged the diffuser foam seal (`diffuser_light_seal_eva`). This example is unsuitable for fabrication.
 

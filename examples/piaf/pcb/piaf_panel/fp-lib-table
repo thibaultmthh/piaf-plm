@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Piaf_Custom")(type "KiCad")(uri "${KIPRJMOD}/../piaf_motherboard/libs/Piaf_Custom.pretty")(options "")(descr "Piaf custom LCSC footprints"))
+  (lib (name "Piaf_USBC")(type "KiCad")(uri "${KIPRJMOD}/../piaf_usbc/libs/Piaf_USBC.pretty")(options "")(descr "Piaf USB-C edge-trimmed HRO footprint"))
+)

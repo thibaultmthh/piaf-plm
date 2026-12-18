@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Piaf_Custom")(type "KiCad")(uri "${KIPRJMOD}/libs/Piaf_Custom.pretty")(options "")(descr "Piaf custom LCSC datasheet footprints"))
+)
