@@ -1,0 +1,38 @@
+{
+  "id": "fast_m25x6_din965",
+  "name": "M2.5×6 Ultra-Low-Profile Wafer Head Screw (k=0.8mm, 304 Stainless)",
+  "kind": "cots",
+  "category": "fastener",
+  "status": "in_progress",
+  "unit": "pcs",
+  "mass_g": 0.35,
+  "model": {
+    "type": "stl",
+    "path": "model.stl",
+    "color": "#b8bfc9",
+    "metalness": 0.85,
+    "roughness": 0.25
+  },
+  "mpn": "WAFER-M2.5x6-A2",
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 0.02
+        },
+        {
+          "qty": 100,
+          "unit": 0.01
+        },
+        {
+          "qty": 1000,
+          "unit": 0.005
+        }
+      ]
+    }
+  ]
+}

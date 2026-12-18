@@ -1,0 +1,39 @@
+{
+  "id": "diffuser_pmma_v13",
+  "name": "Opal PMMA LED Light-Bar Diffuser (1.8 mm)",
+  "kind": "cad_code",
+  "category": "enclosure",
+  "rev": "V13",
+  "status": "locked",
+  "unit": "pcs",
+  "mass_g": 1.1,
+  "material": "High-Haze Frosted Opal-White PMMA (45% transmittance, matte/sandblasted rear face)",
+  "model": {
+    "type": "stl",
+    "path": "model.stl",
+    "color": "#f5f7fa",
+    "opacity": 0.88,
+    "roughness": 0.45
+  },
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 1.5
+        },
+        {
+          "qty": 100,
+          "unit": 0.5
+        },
+        {
+          "qty": 1000,
+          "unit": 0.5
+        }
+      ]
+    }
+  ]
+}

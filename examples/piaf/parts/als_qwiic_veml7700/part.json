@@ -1,0 +1,62 @@
+{
+  "id": "als_qwiic_veml7700",
+  "name": "Qwiic / STEMMA QT VEML7700 Ambient Light Sensor (25.5×17.8 mm, Optional)",
+  "kind": "cots",
+  "category": "sensor",
+  "status": "ordered",
+  "unit": "pcs",
+  "mass_g": 2,
+  "model": {
+    "type": "stl",
+    "path": "model.stl",
+    "color": "#8a2b4a",
+    "roughness": 0.5
+  },
+  "mpn": "VEML7700-QWIIC-GREEN",
+  "connectors": [
+    {
+      "id": "QWIIC",
+      "family": "JST-SH-4P",
+      "gender": "receptacle",
+      "pitch_mm": 1,
+      "pos": [
+        11.3,
+        39.5,
+        55.1
+      ],
+      "exit_dir": [
+        -1,
+        0,
+        0
+      ],
+      "plug_keepout_mm": 4,
+      "pins": [
+        "GND",
+        "+3.3V",
+        "I2C_SDA",
+        "I2C_SCL"
+      ]
+    }
+  ],
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 1.5
+        },
+        {
+          "qty": 100,
+          "unit": 0.9
+        },
+        {
+          "qty": 1000,
+          "unit": 0.9
+        }
+      ]
+    }
+  ]
+}

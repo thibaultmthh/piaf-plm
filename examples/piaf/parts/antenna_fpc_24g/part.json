@@ -1,0 +1,58 @@
+{
+  "id": "antenna_fpc_24g",
+  "name": "2.4 GHz Wi-Fi/BLE FPC Adhesive Antenna (5 dBi, IPEX Gen1)",
+  "kind": "cots",
+  "category": "rf",
+  "status": "ordered",
+  "unit": "pcs",
+  "mass_g": 1.2,
+  "model": {
+    "type": "stl",
+    "path": "model.stl",
+    "color": "#b8862b",
+    "roughness": 0.4
+  },
+  "connectors": [
+    {
+      "id": "COAX_FEED",
+      "family": "UFL-COAX",
+      "gender": "pad",
+      "pos": [
+        -1.0,
+        40.4,
+        65.0
+      ],
+      "exit_dir": [
+        0,
+        -1,
+        -0.3
+      ],
+      "plug_keepout_mm": 3,
+      "pins": [
+        "RF_2G4",
+        "GND"
+      ]
+    }
+  ],
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 0.1
+        },
+        {
+          "qty": 100,
+          "unit": 0.08
+        },
+        {
+          "qty": 1000,
+          "unit": 0.06
+        }
+      ]
+    }
+  ]
+}

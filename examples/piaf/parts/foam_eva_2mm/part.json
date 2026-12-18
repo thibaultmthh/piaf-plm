@@ -1,0 +1,29 @@
+{
+  "id": "foam_eva_2mm",
+  "name": "3M Single-Sided Black EVA Foam Tape (2 mm × 15 mm)",
+  "kind": "consumable",
+  "category": "adhesive",
+  "status": "ordered",
+  "unit": "mm",
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 0.0002
+        },
+        {
+          "qty": 100,
+          "unit": 0.0002
+        },
+        {
+          "qty": 1000,
+          "unit": 0.0002
+        }
+      ]
+    }
+  ]
+}

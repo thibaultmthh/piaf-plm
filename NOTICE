@@ -1,0 +1,7 @@
+Piaf PLM
+
+The PLM software, UI, tests and framework documentation are licensed under
+the Apache License, Version 2.0. See LICENSE.
+
+The Piaf product example under examples/piaf/ is excluded from that license.
+See examples/piaf/LICENSE for the terms applicable to the example.

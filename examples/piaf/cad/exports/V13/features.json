@@ -1,0 +1,1155 @@
+{
+  "rev": "V13",
+  "features": [
+    {
+      "name": "top_boss_l",
+      "part_id": "enclosure_body_cnc_v13",
+      "desc": "Top-left CNC M2.5 boss + R3.0 fillet",
+      "center": [
+        -55.25,
+        32.15,
+        75.0
+      ],
+      "size": [
+        7.5,
+        20.3,
+        7.0
+      ],
+      "bbox": [
+        -59.0,
+        -51.5,
+        22.0,
+        42.3,
+        71.5,
+        78.5
+      ]
+    },
+    {
+      "name": "top_boss_r",
+      "part_id": "enclosure_body_cnc_v13",
+      "desc": "Top-right CNC M2.5 boss + R3.0 fillet",
+      "center": [
+        55.25,
+        32.15,
+        75.0
+      ],
+      "size": [
+        7.5,
+        20.3,
+        7.0
+      ],
+      "bbox": [
+        51.5,
+        59.0,
+        22.0,
+        42.3,
+        71.5,
+        78.5
+      ]
+    },
+    {
+      "name": "eink_window",
+      "part_id": "enclosure_body_cnc_v13",
+      "desc": "Front CNC E-Ink viewing aperture",
+      "center": [
+        0.0,
+        9.5,
+        39.5
+      ],
+      "size": [
+        94.0,
+        15.0,
+        57.0
+      ],
+      "bbox": [
+        -47.0,
+        47.0,
+        2.0,
+        17.0,
+        11.0,
+        68.0
+      ]
+    },
+    {
+      "name": "led_slot",
+      "part_id": "enclosure_body_cnc_v13",
+      "desc": "Front CNC LED diffuser slot",
+      "center": [
+        0.0,
+        18.5,
+        72.0
+      ],
+      "size": [
+        91.0,
+        4.0,
+        4.0
+      ],
+      "bbox": [
+        -45.5,
+        45.5,
+        16.5,
+        20.5,
+        70.0,
+        74.0
+      ]
+    },
+    {
+      "name": "button_wells",
+      "part_id": "enclosure_body_cnc_v13",
+      "desc": "Top CNC recessed shadow-gap button bores",
+      "center": [
+        16.0,
+        34.5,
+        79.0
+      ],
+      "size": [
+        47.0,
+        11.0,
+        3.0
+      ],
+      "bbox": [
+        -7.5,
+        39.5,
+        29.0,
+        40.0,
+        77.5,
+        80.5
+      ]
+    },
+    {
+      "name": "foot_pockets",
+      "part_id": "enclosure_body_cnc_v13",
+      "desc": "Bottom CNC 0.5 mm recessed silicone foot pockets",
+      "center": [
+        0.0,
+        23.0,
+        0.3
+      ],
+      "size": [
+        100.0,
+        38.0,
+        0.6
+      ],
+      "bbox": [
+        -50.0,
+        50.0,
+        4.0,
+        42.0,
+        0.0,
+        0.6
+      ]
+    },
+    {
+      "name": "baffle",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Main horizontal thermal & cable divider spine",
+      "center": [
+        0.0,
+        30.29,
+        36.0
+      ],
+      "size": [
+        117.7,
+        23.03,
+        1.8
+      ],
+      "bbox": [
+        -58.85,
+        58.85,
+        18.77,
+        41.8,
+        35.1,
+        36.9
+      ]
+    },
+    {
+      "name": "rail_l",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Left perimeter 6-DOF side rail (X=-58.85)",
+      "center": [
+        -57.75,
+        36.4,
+        40.9
+      ],
+      "size": [
+        2.2,
+        10.8,
+        54.2
+      ],
+      "bbox": [
+        -58.85,
+        -56.65,
+        31.0,
+        41.8,
+        13.8,
+        68.0
+      ]
+    },
+    {
+      "name": "rail_r",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Right perimeter 6-DOF side rail (X=+58.85)",
+      "center": [
+        57.75,
+        36.4,
+        40.9
+      ],
+      "size": [
+        2.2,
+        10.8,
+        54.2
+      ],
+      "bbox": [
+        56.65,
+        58.85,
+        31.0,
+        41.8,
+        13.8,
+        68.0
+      ]
+    },
+    {
+      "name": "tie_l",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Left upper closed tie-beam",
+      "center": [
+        -35.98,
+        35.7,
+        64.97
+      ],
+      "size": [
+        45.75,
+        9.4,
+        11.55
+      ],
+      "bbox": [
+        -58.85,
+        -13.1,
+        31.0,
+        40.4,
+        59.2,
+        70.75
+      ]
+    },
+    {
+      "name": "tie_r",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Right upper closed tie-beam",
+      "center": [
+        51.92,
+        34.1,
+        68.08
+      ],
+      "size": [
+        13.85,
+        6.2,
+        5.35
+      ],
+      "bbox": [
+        45.0,
+        58.85,
+        31.0,
+        37.2,
+        65.4,
+        70.75
+      ]
+    },
+    {
+      "name": "shld_l",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Left top Z-locating shoulder under CNC boss",
+      "center": [
+        -53.9,
+        34.1,
+        69.7
+      ],
+      "size": [
+        3.4,
+        6.2,
+        3.1
+      ],
+      "bbox": [
+        -55.6,
+        -52.2,
+        31.0,
+        37.2,
+        68.15,
+        71.25
+      ]
+    },
+    {
+      "name": "shld_r",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Right top Z-locating shoulder under CNC boss",
+      "center": [
+        53.9,
+        34.1,
+        69.7
+      ],
+      "size": [
+        3.4,
+        6.2,
+        3.1
+      ],
+      "bbox": [
+        52.2,
+        55.6,
+        31.0,
+        37.2,
+        68.15,
+        71.25
+      ]
+    },
+    {
+      "name": "flex_mid",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Center-Mid 14.04° tilted MB back support pedestal",
+      "center": [
+        0.0,
+        18.14,
+        39.05
+      ],
+      "size": [
+        12.0,
+        6.26,
+        7.9
+      ],
+      "bbox": [
+        -6.0,
+        6.0,
+        15.01,
+        21.28,
+        35.1,
+        43.0
+      ]
+    },
+    {
+      "name": "flex_ur",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Upper-Right 14.04° tilted MB back support",
+      "center": [
+        42.5,
+        26.11,
+        56.48
+      ],
+      "size": [
+        4.0,
+        10.17,
+        14.1
+      ],
+      "bbox": [
+        40.5,
+        44.5,
+        21.03,
+        31.2,
+        49.43,
+        63.53
+      ]
+    },
+    {
+      "name": "flex_ul",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Upper-Left 14.04° tilted MB back support (gusseted)",
+      "center": [
+        -42.0,
+        27.87,
+        45.94
+      ],
+      "size": [
+        9.0,
+        18.05,
+        19.67
+      ],
+      "bbox": [
+        -46.5,
+        -37.5,
+        18.85,
+        36.9,
+        36.1,
+        55.77
+      ]
+    },
+    {
+      "name": "xrail_r",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Right 14.04° tilted L-cheek (lateral + rear lip)",
+      "center": [
+        49.98,
+        23.31,
+        50.05
+      ],
+      "size": [
+        4.75,
+        19.38,
+        27.9
+      ],
+      "bbox": [
+        47.6,
+        52.35,
+        13.62,
+        33.0,
+        36.1,
+        64.0
+      ]
+    },
+    {
+      "name": "lip_r",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Right inward 14.04° rear clamp lip (X=47.6..50.6)",
+      "center": [
+        49.1,
+        19.75,
+        49.95
+      ],
+      "size": [
+        3.0,
+        8.46,
+        26.58
+      ],
+      "bbox": [
+        47.6,
+        50.6,
+        15.52,
+        23.99,
+        36.66,
+        63.24
+      ]
+    },
+    {
+      "name": "xrail_l",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Left 14.04° tilted L-cheek (lateral + rear lip)",
+      "center": [
+        -54.0,
+        25.11,
+        50.65
+      ],
+      "size": [
+        5.0,
+        15.77,
+        27.7
+      ],
+      "bbox": [
+        -56.5,
+        -51.5,
+        17.23,
+        33.0,
+        36.8,
+        64.5
+      ]
+    },
+    {
+      "name": "lip_l",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Left inward 14.04° rear clamp lip (X=-54.9..-51.5)",
+      "center": [
+        -53.2,
+        21.27,
+        56.01
+      ],
+      "size": [
+        3.4,
+        4.37,
+        10.19
+      ],
+      "bbox": [
+        -54.9,
+        -51.5,
+        19.09,
+        23.45,
+        50.92,
+        61.11
+      ]
+    },
+    {
+      "name": "bot_lip_l",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Left bottom-edge PCB Z-cradle tongue + rear catch",
+      "center": [
+        4.0,
+        13.1,
+        9.08
+      ],
+      "size": [
+        68.0,
+        12.2,
+        2.0
+      ],
+      "bbox": [
+        -30.0,
+        38.0,
+        7.0,
+        19.2,
+        8.08,
+        10.08
+      ]
+    },
+    {
+      "name": "bot_lip_r",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Right bottom-edge PCB Z-cradle tongue + rear catch",
+      "center": [
+        10.5,
+        9.15,
+        9.08
+      ],
+      "size": [
+        7.0,
+        1.5,
+        2.0
+      ],
+      "bbox": [
+        7.0,
+        14.0,
+        8.4,
+        9.9,
+        8.08,
+        10.08
+      ]
+    },
+    {
+      "name": "sen_front",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "SEN66 front divider wall w/ JST-GH cable tunnel",
+      "center": [
+        4.0,
+        18.6,
+        21.89
+      ],
+      "size": [
+        60.6,
+        1.6,
+        27.62
+      ],
+      "bbox": [
+        -26.3,
+        34.3,
+        17.8,
+        19.4,
+        8.08,
+        35.7
+      ]
+    },
+    {
+      "name": "sen_l",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "SEN66 left chamber wall",
+      "center": [
+        -25.4,
+        30.6,
+        21.89
+      ],
+      "size": [
+        1.8,
+        22.4,
+        27.62
+      ],
+      "bbox": [
+        -26.3,
+        -24.5,
+        19.4,
+        41.8,
+        8.08,
+        35.7
+      ]
+    },
+    {
+      "name": "sen_r",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "SEN66 right chamber wall",
+      "center": [
+        33.4,
+        30.6,
+        21.89
+      ],
+      "size": [
+        1.8,
+        22.4,
+        27.62
+      ],
+      "bbox": [
+        32.5,
+        34.3,
+        19.4,
+        41.8,
+        8.08,
+        35.7
+      ]
+    },
+    {
+      "name": "usbc_ped",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "USB-C daughterboard support pedestal",
+      "center": [
+        44.15,
+        29.9,
+        10.34
+      ],
+      "size": [
+        20.3,
+        23.8,
+        4.52
+      ],
+      "bbox": [
+        34.0,
+        54.3,
+        18.0,
+        41.8,
+        8.08,
+        12.6
+      ]
+    },
+    {
+      "name": "usbc_stop",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "USB-C front insertion-force stop wall",
+      "center": [
+        45.0,
+        22.85,
+        11.34
+      ],
+      "size": [
+        18.6,
+        1.5,
+        6.52
+      ],
+      "bbox": [
+        35.7,
+        54.3,
+        22.1,
+        23.6,
+        8.08,
+        14.6
+      ]
+    },
+    {
+      "name": "usbc_wl",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "USB-C left side guide wall",
+      "center": [
+        36.53,
+        32.75,
+        11.64
+      ],
+      "size": [
+        1.65,
+        18.1,
+        7.12
+      ],
+      "bbox": [
+        35.7,
+        37.35,
+        23.7,
+        41.8,
+        8.08,
+        15.2
+      ]
+    },
+    {
+      "name": "usbc_wr",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "USB-C right side guide wall",
+      "center": [
+        53.47,
+        32.75,
+        11.64
+      ],
+      "size": [
+        1.65,
+        18.1,
+        7.12
+      ],
+      "bbox": [
+        52.65,
+        54.3,
+        23.7,
+        41.8,
+        8.08,
+        15.2
+      ]
+    },
+    {
+      "name": "scap_floor",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Supercap insulated floor cup",
+      "center": [
+        -38.5,
+        29.9,
+        8.68
+      ],
+      "size": [
+        27.0,
+        23.8,
+        1.2
+      ],
+      "bbox": [
+        -52.0,
+        -25.0,
+        18.0,
+        41.8,
+        8.08,
+        9.28
+      ]
+    },
+    {
+      "name": "scap_front",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Supercap front wall w/ J2 lead exit slot",
+      "center": [
+        -38.5,
+        21.9,
+        21.89
+      ],
+      "size": [
+        27.0,
+        2.0,
+        27.62
+      ],
+      "bbox": [
+        -52.0,
+        -25.0,
+        20.9,
+        22.9,
+        8.08,
+        35.7
+      ]
+    },
+    {
+      "name": "scap_rear_lip",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Supercap bottom-rear retention lip",
+      "center": [
+        -38.5,
+        35.0,
+        9.08
+      ],
+      "size": [
+        27.0,
+        1.8,
+        2.0
+      ],
+      "bbox": [
+        -52.0,
+        -25.0,
+        34.1,
+        35.9,
+        8.08,
+        10.08
+      ]
+    },
+    {
+      "name": "tower_l",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Left Button PCB tower (w/ antenna relief notch)",
+      "center": [
+        -10.25,
+        35.75,
+        53.15
+      ],
+      "size": [
+        3.5,
+        12.1,
+        35.1
+      ],
+      "bbox": [
+        -12.0,
+        -8.5,
+        29.7,
+        41.8,
+        35.6,
+        70.7
+      ]
+    },
+    {
+      "name": "tower_r",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Right Button PCB tower (w/ rear registration boss)",
+      "center": [
+        42.25,
+        35.95,
+        53.15
+      ],
+      "size": [
+        3.5,
+        12.5,
+        35.1
+      ],
+      "bbox": [
+        40.5,
+        44.0,
+        29.7,
+        42.2,
+        35.6,
+        70.7
+      ]
+    },
+    {
+      "name": "btn_shelf",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Button PCB rear-entry support shelf",
+      "center": [
+        16.0,
+        33.65,
+        69.62
+      ],
+      "size": [
+        59.2,
+        11.3,
+        2.95
+      ],
+      "bbox": [
+        -13.6,
+        45.6,
+        28.0,
+        39.3,
+        68.15,
+        71.1
+      ]
+    },
+    {
+      "name": "btn_fstop",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Button PCB front stop wall",
+      "center": [
+        16.0,
+        28.65,
+        71.2
+      ],
+      "size": [
+        59.2,
+        1.3,
+        1.9
+      ],
+      "bbox": [
+        -13.6,
+        45.6,
+        28.0,
+        29.3,
+        70.25,
+        72.15
+      ]
+    },
+    {
+      "name": "btn_rdetent",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Button PCB rear click-detent nub",
+      "center": [
+        16.0,
+        38.97,
+        70.67
+      ],
+      "size": [
+        8.0,
+        0.65,
+        0.85
+      ],
+      "bbox": [
+        12.0,
+        20.0,
+        38.65,
+        39.3,
+        70.25,
+        71.1
+      ]
+    },
+    {
+      "name": "btn_wl",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Button PCB left guide wall",
+      "center": [
+        -12.88,
+        33.38,
+        72.05
+      ],
+      "size": [
+        1.45,
+        10.75,
+        3.6
+      ],
+      "bbox": [
+        -13.6,
+        -12.15,
+        28.0,
+        38.75,
+        70.25,
+        73.85
+      ]
+    },
+    {
+      "name": "btn_wr",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Button PCB right guide wall",
+      "center": [
+        44.88,
+        33.38,
+        72.05
+      ],
+      "size": [
+        1.45,
+        10.75,
+        3.6
+      ],
+      "bbox": [
+        44.15,
+        45.6,
+        28.0,
+        38.75,
+        70.25,
+        73.85
+      ]
+    },
+    {
+      "name": "btn_clip_l",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Left Button PCB top Z-hold-down rail (0.85 mm)",
+      "center": [
+        -12.0,
+        32.25,
+        73.14
+      ],
+      "size": [
+        3.2,
+        6.5,
+        1.35
+      ],
+      "bbox": [
+        -13.6,
+        -10.4,
+        29.0,
+        35.5,
+        72.47,
+        73.82
+      ]
+    },
+    {
+      "name": "btn_clip_r",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Right Button PCB top Z-hold-down rail (0.85 mm)",
+      "center": [
+        44.0,
+        32.25,
+        73.14
+      ],
+      "size": [
+        3.2,
+        6.5,
+        1.35
+      ],
+      "bbox": [
+        42.4,
+        45.6,
+        29.0,
+        35.5,
+        72.47,
+        73.82
+      ]
+    },
+    {
+      "name": "spk_pocket",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "2520BOX speaker pocket & side wire exit",
+      "center": [
+        -42.08,
+        38.85,
+        47.65
+      ],
+      "size": [
+        33.55,
+        5.9,
+        24.1
+      ],
+      "bbox": [
+        -58.85,
+        -25.3,
+        35.9,
+        41.8,
+        35.6,
+        59.7
+      ]
+    },
+    {
+      "name": "als_holder",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "Adafruit PID 4162 VEML7700 ALS cantilevered bracket",
+      "center": [
+        25.25,
+        37.5,
+        52.3
+      ],
+      "size": [
+        31.5,
+        3.4,
+        32.0
+      ],
+      "bbox": [
+        9.5,
+        41.0,
+        35.8,
+        39.2,
+        36.3,
+        68.3
+      ]
+    },
+    {
+      "name": "cbl_clips",
+      "part_id": "midframe_pcabs_v13",
+      "desc": "3x horizontal baffle cable C-clips",
+      "center": [
+        3.0,
+        31.75,
+        38.2
+      ],
+      "size": [
+        53.0,
+        4.5,
+        4.2
+      ],
+      "bbox": [
+        -23.5,
+        29.5,
+        29.5,
+        34.0,
+        36.1,
+        40.3
+      ]
+    },
+    {
+      "name": "usbc_clamp_l",
+      "part_id": "backplate_pcabs_v13",
+      "desc": "Backplate left USB-C top clamp rib",
+      "center": [
+        38.6,
+        41.1,
+        15.32
+      ],
+      "size": [
+        1.6,
+        2.8,
+        1.8
+      ],
+      "bbox": [
+        37.8,
+        39.4,
+        39.7,
+        42.5,
+        14.42,
+        16.22
+      ]
+    },
+    {
+      "name": "usbc_clamp_r",
+      "part_id": "backplate_pcabs_v13",
+      "desc": "Backplate right USB-C top clamp rib",
+      "center": [
+        51.4,
+        41.1,
+        15.32
+      ],
+      "size": [
+        1.6,
+        2.8,
+        1.8
+      ],
+      "bbox": [
+        50.6,
+        52.2,
+        39.7,
+        42.5,
+        14.42,
+        16.22
+      ]
+    },
+    {
+      "name": "usbc_cutout",
+      "part_id": "backplate_pcabs_v13",
+      "desc": "Backplate USB-C slot (9.8x4.0) + counterbore (13.8x8.2)",
+      "center": [
+        45.0,
+        43.4,
+        16.0
+      ],
+      "size": [
+        13.8,
+        2.2,
+        8.2
+      ],
+      "bbox": [
+        38.1,
+        51.9,
+        42.3,
+        44.5,
+        11.9,
+        20.1
+      ]
+    },
+    {
+      "name": "als_bore",
+      "part_id": "backplate_pcabs_v13",
+      "desc": "Backplate Ø2.2 mm VEML7700 aperture + 45° exterior optical cone",
+      "center": [
+        24.0,
+        43.4,
+        55.1
+      ],
+      "size": [
+        5.0,
+        2.2,
+        5.0
+      ],
+      "bbox": [
+        21.5,
+        26.5,
+        42.3,
+        44.5,
+        52.6,
+        57.6
+      ]
+    },
+    {
+      "name": "spk_grille",
+      "part_id": "backplate_pcabs_v13",
+      "desc": "Backplate 3-slot speaker acoustic micro-grille",
+      "center": [
+        -39.5,
+        43.4,
+        48.0
+      ],
+      "size": [
+        12.0,
+        2.2,
+        10.0
+      ],
+      "bbox": [
+        -45.5,
+        -33.5,
+        42.3,
+        44.5,
+        43.0,
+        53.0
+      ]
+    },
+    {
+      "name": "sen66_grille",
+      "part_id": "backplate_pcabs_v13",
+      "desc": "Backplate SEN66 inlet & fan outlet vent grille",
+      "center": [
+        3.45,
+        43.4,
+        21.0
+      ],
+      "size": [
+        48.7,
+        2.2,
+        22.0
+      ],
+      "bbox": [
+        -20.9,
+        27.8,
+        42.3,
+        44.5,
+        10.0,
+        32.0
+      ]
+    }
+  ]
+}

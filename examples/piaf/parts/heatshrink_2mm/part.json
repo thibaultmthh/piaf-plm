@@ -1,0 +1,30 @@
+{
+  "id": "heatshrink_2mm",
+  "name": "Heat-Shrink Tubing Ø2.5 mm Black Polyolefin (2:1)",
+  "kind": "consumable",
+  "category": "adhesive",
+  "status": "in_progress",
+  "unit": "mm",
+  "mass_g": 0.004,
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 0.0001
+        },
+        {
+          "qty": 100,
+          "unit": 0.0001
+        },
+        {
+          "qty": 1000,
+          "unit": 0.0001
+        }
+      ]
+    }
+  ]
+}

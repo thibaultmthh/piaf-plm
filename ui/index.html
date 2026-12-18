@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Piaf PLM — AI-First Hardware Explorer</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <div>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <div class="brand-title" id="product-title">Piaf PLM</div>
+              <select id="assembly-select" class="asm-select" title="Switch product assembly / variant"></select>
+            </div>
+            <div class="brand-sub" id="product-sub">Loading product graph…</div>
+          </div>
+        </div>
+
+        <nav class="tabs" role="tablist">
+          <button class="tab active" data-tab="explorer">3D Explorer</button>
+          <button class="tab" data-tab="assembly">Assembly Guide</button>
+          <button class="tab" data-tab="wiring">Wiring Diagram</button>
+          <button class="tab" data-tab="bom">BOM &amp; COGS</button>
+          <button class="tab" data-tab="health">Health &amp; ADRs</button>
+        </nav>
+
+        <div class="topbar-actions">
+          <a class="btn btn-primary" style="text-decoration:none" href="/tour.html">V13 tour ↗</a>
+          <span id="health-pill" class="pill pill-ok">Checking…</span>
+          <button id="rebuild-btn" class="btn btn-secondary" title="Re-read parts/, assemblies/, KiCad BOMs, and rebuild bundle">
+            ↻ Rebuild
+          </button>
+        </div>
+      </header>
+
+      <main class="main-stage">
+        <!-- TAB 1 & 2 SHARE THE 3D VIEWPORT CONTAINER FOR ZERO RE-UPLOAD -->
+        <section id="view-3d-shell" class="split-layout">
+          <!-- Left Sidebar (Part Tree in Explorer, Step List in Assembly) -->
+          <aside class="panel panel-left" id="left-panel"></aside>
+
+          <!-- Center 3D Viewport -->
+          <div class="viewport-wrap">
+            <canvas id="gl-canvas"></canvas>
+
+            <div class="vp-overlay-top">
+              <div class="vp-cam-group">
+                <button class="vp-btn" data-cam="iso">3/4 Iso</button>
+                <button class="vp-btn" data-cam="front">Front</button>
+                <button class="vp-btn" data-cam="back">Back</button>
+                <button class="vp-btn" data-cam="top">Top</button>
+                <button class="vp-btn" data-cam="side">Side</button>
+              </div>
+              <div class="vp-cam-group">
+                <label class="vp-toggle">
+                  <input type="checkbox" id="xray-toggle" />
+                  <span>X-Ray Shell</span>
+                </label>
+                <label class="vp-toggle">
+                  <input type="checkbox" id="collision-toggle" />
+                  <span>Collisions</span>
+                </label>
+                <label class="vp-slider">
+                  <span>Explode</span>
+                  <input type="range" id="explode-slider" min="0" max="100" value="0" />
+                  <span id="explode-val" class="mono">0%</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="vp-overlay-bottom">
+              <span id="vp-hint">Left-drag: Orbit · Right-drag: Pan · Scroll: Zoom · Click part to inspect</span>
+              <span id="vp-stats" class="mono"></span>
+            </div>
+          </div>
+
+          <!-- Right Inspector (Part Inspector in Explorer, Step Details in Assembly) -->
+          <aside class="panel panel-right" id="right-panel"></aside>
+        </section>
+
+        <!-- TAB 3: WIRING DIAGRAM -->
+        <section id="view-wiring" class="full-view hidden"></section>
+
+        <!-- TAB 4: BOM & COGS -->
+        <section id="view-bom" class="full-view hidden"></section>
+
+        <!-- TAB 4: HEALTH & ADRs -->
+        <section id="view-health" class="full-view hidden"></section>
+      </main>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

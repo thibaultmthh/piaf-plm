@@ -1,0 +1,59 @@
+{
+  "id": "supercap_5v5_2f5",
+  "name": "Supercapacitor 5.5V 2.5F Low-ESR (CDA CHP5R5L255R-TW)",
+  "kind": "cots",
+  "category": "power",
+  "status": "ordered",
+  "unit": "pcs",
+  "mass_g": 8.5,
+  "model": {
+    "type": "stl",
+    "path": "model.stl",
+    "color": "#2d6a9f",
+    "roughness": 0.45
+  },
+  "mpn": "CHP5R5L255R-TW",
+  "connectors": [
+    {
+      "id": "LEADS",
+      "family": "JST-GH-2P",
+      "gender": "pad",
+      "pos": [
+        -47.75,
+        28.5,
+        11.5
+      ],
+      "exit_dir": [
+        0,
+        -1,
+        0
+      ],
+      "plug_keepout_mm": 3,
+      "pins": [
+        "SCAP_POS",
+        "GND"
+      ]
+    }
+  ],
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 0.7
+        },
+        {
+          "qty": 100,
+          "unit": 0.6
+        },
+        {
+          "qty": 1000,
+          "unit": 0.4
+        }
+      ]
+    }
+  ]
+}

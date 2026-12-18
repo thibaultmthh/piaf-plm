@@ -1,0 +1,59 @@
+{
+  "id": "button_cap_silver_cnc_v13",
+  "name": "CNC Tactile Button Cap — Silver (6061-T6 Clear Anodized)",
+  "kind": "cad_code",
+  "category": "enclosure",
+  "rev": "V13",
+  "status": "ordered",
+  "unit": "pcs",
+  "mass_g": 1.8,
+  "material": "Aluminum 6061-T6, 180# bead-blasted & clear anodized",
+  "model": {
+    "type": "stl",
+    "path": "model.stl",
+    "color": "#cfd4dc",
+    "metalness": 0.78,
+    "roughness": 0.28
+  },
+  "invariants": [
+    {
+      "id": "MODEL_EXISTS",
+      "description": "Viewer mesh must exist",
+      "severity": "error",
+      "rule": {
+        "type": "file_exists",
+        "path": "model.stl"
+      }
+    }
+  ],
+  "meta": {
+    "blast_grit": "180#",
+    "finish": "Clear / natural silver anodized (co-batched with enclosure_body_cnc_v13)",
+    "color_hex": "#cfd4dc",
+    "buttons": [
+      "VIEW",
+      "LIGHT"
+    ]
+  },
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 8
+        },
+        {
+          "qty": 100,
+          "unit": 4
+        },
+        {
+          "qty": 1000,
+          "unit": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "cable_gh6p_usbc",
+  "name": "JST-GH 6-Pin 1-to-1 Straight Silicone Cable (10 cm)",
+  "kind": "cots",
+  "category": "cable",
+  "status": "ordered",
+  "unit": "pcs",
+  "mass_g": 2,
+  "invariants": [
+    {
+      "id": "POLARITY_1TO1",
+      "description": "MUST be 1-to-1 straight-through (NOT reversed Pixhawk cable) or USB_DP/DN swap silently breaks USB enumeration",
+      "severity": "error"
+    }
+  ],
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 0.3
+        },
+        {
+          "qty": 100,
+          "unit": 0.3
+        },
+        {
+          "qty": 1000,
+          "unit": 0.3
+        }
+      ]
+    }
+  ]
+}

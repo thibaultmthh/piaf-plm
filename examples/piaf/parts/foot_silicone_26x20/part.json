@@ -1,0 +1,46 @@
+{
+  "id": "foot_silicone_26x20",
+  "name": "3M Self-Adhesive Silicone Foot Strip (26×38×1.5 mm, Full-Depth Anti-Tip)",
+  "kind": "cots",
+  "category": "enclosure",
+  "status": "in_progress",
+  "unit": "pcs",
+  "mass_g": 1.7,
+  "model": {
+    "type": "primitive",
+    "shape": "box",
+    "size": [
+      26,
+      38,
+      1.5
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "color": "#222428",
+    "roughness": 0.9
+  },
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 0.1
+        },
+        {
+          "qty": 100,
+          "unit": 0.05
+        },
+        {
+          "qty": 1000,
+          "unit": 0.03
+        }
+      ]
+    }
+  ]
+}

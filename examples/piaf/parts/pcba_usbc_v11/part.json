@@ -1,0 +1,85 @@
+{
+  "id": "pcba_usbc_v11",
+  "name": "USB-C Daughterboard PCBA (V11)",
+  "kind": "kicad_pcba",
+  "category": "electronics",
+  "rev": "V11",
+  "status": "ordered",
+  "unit": "pcs",
+  "mass_g": 2.5,
+  "material": "FR4 1.6 mm ENIG (panelized with motherboard)",
+  "model": {
+    "type": "stl",
+    "path": "model.stl",
+    "color": "#1d6b42",
+    "metalness": 0.2,
+    "roughness": 0.55
+  },
+  "connectors": [
+    {
+      "id": "U_J2",
+      "family": "JST-GH-6P",
+      "gender": "receptacle",
+      "pitch_mm": 1.25,
+      "pos": [
+        45,
+        24.5,
+        15.2
+      ],
+      "exit_dir": [
+        0,
+        -1,
+        0
+      ],
+      "plug_keepout_mm": 4,
+      "pins": [
+        "+5V_RAW",
+        "GND",
+        "USB_DP",
+        "USB_DN",
+        "GND",
+        "+5V_RAW"
+      ]
+    }
+  ],
+  "invariants": [
+    {
+      "id": "USBC_RECEPTACLE",
+      "description": "U_J1 must be HRO TYPE-C-31-M-12 (C165948)",
+      "severity": "error",
+      "rule": {
+        "type": "kicad_bom_value",
+        "designator": "U_J1",
+        "expected_lcsc": "C165948"
+      }
+    }
+  ],
+  "meta": {},
+  "producer": {
+    "type": "kicad_pcba",
+    "bom_csv": "../../electronics/panel.csv",
+    "manifest_json": "../../electronics/manifest.json",
+    "designator_regex": "^U_"
+  },
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 0
+        },
+        {
+          "qty": 100,
+          "unit": 0
+        },
+        {
+          "qty": 1000,
+          "unit": 0
+        }
+      ]
+    }
+  ]
+}

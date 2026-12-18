@@ -1,0 +1,312 @@
+{
+  "id": "pcba_motherboard_v11",
+  "name": "Piaf Motherboard PCBA (V11 — 4-Layer ENIG)",
+  "kind": "kicad_pcba",
+  "category": "electronics",
+  "rev": "V11",
+  "status": "ordered",
+  "unit": "pcs",
+  "mass_g": 24,
+  "material": "FR4 1.6 mm 4-Layer JLC04161H-7628 ENIG",
+  "model": {
+    "type": "stl",
+    "path": "model.stl",
+    "color": "#1d6b42",
+    "metalness": 0.2,
+    "roughness": 0.55
+  },
+  "connectors": [
+    {
+      "id": "J1",
+      "family": "JST-GH-6P",
+      "gender": "receptacle",
+      "pitch_mm": 1.25,
+      "pos": [
+        41.5,
+        10.55,
+        14.16
+      ],
+      "exit_dir": [
+        0,
+        0.2425,
+        0.9701
+      ],
+      "plug_keepout_mm": 5,
+      "pins": [
+        "+5V_RAW",
+        "GND",
+        "USB_DP",
+        "USB_DN",
+        "GND",
+        "+5V_RAW"
+      ]
+    },
+    {
+      "id": "J2",
+      "family": "JST-GH-2P",
+      "gender": "receptacle",
+      "pitch_mm": 1.25,
+      "pos": [
+        -47,
+        10.55,
+        14.16
+      ],
+      "exit_dir": [
+        0,
+        0.2425,
+        0.9701
+      ],
+      "plug_keepout_mm": 5,
+      "pins": [
+        "SCAP_POS",
+        "GND"
+      ]
+    },
+    {
+      "id": "J4",
+      "family": "JST-SH-4P",
+      "gender": "receptacle",
+      "pitch_mm": 1,
+      "pos": [
+        43,
+        14.43,
+        29.69
+      ],
+      "exit_dir": [
+        1,
+        0,
+        0
+      ],
+      "plug_keepout_mm": 4,
+      "pins": [
+        "GND",
+        "+3.3V",
+        "I2C_SDA",
+        "I2C_SCL"
+      ]
+    },
+    {
+      "id": "J6",
+      "family": "FPC-24P-0.5MM",
+      "gender": "receptacle",
+      "pitch_mm": 0.5,
+      "pos": [
+        -43.5,
+        17.1,
+        40.36
+      ],
+      "exit_dir": [
+        -1,
+        0,
+        0
+      ],
+      "plug_keepout_mm": 2,
+      "pins": [
+        "VCOM",
+        "VGL",
+        "VSL",
+        "VGH",
+        "VSH1",
+        "VPP",
+        "VDD",
+        "GND",
+        "VCI",
+        "VDDIO",
+        "MOSI",
+        "SCLK",
+        "CS",
+        "DC",
+        "RST",
+        "BUSY",
+        "BS1",
+        "TSDA",
+        "TSCL",
+        "VSH2",
+        "NC",
+        "RESE",
+        "GDR",
+        "NC"
+      ]
+    },
+    {
+      "id": "J7",
+      "family": "JST-GH-2P",
+      "gender": "receptacle",
+      "pitch_mm": 1.25,
+      "pos": [
+        43,
+        20.49,
+        53.94
+      ],
+      "exit_dir": [
+        1,
+        0,
+        0
+      ],
+      "plug_keepout_mm": 5,
+      "pins": [
+        "SPK_P",
+        "SPK_N"
+      ]
+    },
+    {
+      "id": "J8",
+      "family": "JST-GH-6P",
+      "gender": "receptacle",
+      "pitch_mm": 1.25,
+      "pos": [
+        23.2,
+        10.55,
+        14.16
+      ],
+      "exit_dir": [
+        0,
+        0.2425,
+        0.9701
+      ],
+      "plug_keepout_mm": 5,
+      "pins": [
+        "+3.3V",
+        "GND",
+        "I2C_SDA",
+        "I2C_SCL",
+        "GND",
+        "+3.3V"
+      ]
+    },
+    {
+      "id": "J9",
+      "family": "JST-SH-4P",
+      "gender": "receptacle",
+      "pitch_mm": 1,
+      "pos": [
+        32.5,
+        16.37,
+        37.45
+      ],
+      "exit_dir": [
+        0,
+        -0.2425,
+        -0.9701
+      ],
+      "plug_keepout_mm": 4,
+      "pins": [
+        "GND",
+        "BTN_VIEW",
+        "BTN_LIGHT",
+        "BTN_ACTION"
+      ]
+    },
+    {
+      "id": "J10",
+      "family": "JST-SH-4P",
+      "gender": "receptacle",
+      "pitch_mm": 1,
+      "pos": [
+        43,
+        18.31,
+        45.21
+      ],
+      "exit_dir": [
+        1,
+        0,
+        0
+      ],
+      "plug_keepout_mm": 4,
+      "pins": [
+        "GND",
+        "+3.3V",
+        "I2C_SDA",
+        "I2C_SCL"
+      ]
+    },
+    {
+      "id": "U3_UFL",
+      "family": "UFL-COAX",
+      "gender": "receptacle",
+      "pos": [
+        -8,
+        21.46,
+        57.82
+      ],
+      "exit_dir": [
+        0,
+        0.9701,
+        -0.2425
+      ],
+      "plug_keepout_mm": 3,
+      "pins": [
+        "RF_2G4",
+        "GND"
+      ]
+    }
+  ],
+  "invariants": [
+    {
+      "id": "R1_VBUS_2K2",
+      "description": "R1 must be 2.2k (C25879) so VBUS_SENSE stays above ESP32-S3 VIH_min at 4.75V USB",
+      "severity": "error",
+      "rule": {
+        "type": "kicad_bom_value",
+        "designator": "R1",
+        "expected_comment": "2.2k",
+        "expected_lcsc": "C25879"
+      }
+    },
+    {
+      "id": "U3_WROOM_1U",
+      "description": "U3 must be ESP32-S3-WROOM-1U-N8R2 (C3013944) with external U.FL connector",
+      "severity": "error",
+      "rule": {
+        "type": "kicad_bom_value",
+        "designator": "U3",
+        "expected_comment": "ESP32-S3-WROOM-1U-N8R2",
+        "expected_lcsc": "C3013944"
+      }
+    },
+    {
+      "id": "J6_EINK_FPC",
+      "description": "J6 must be AFC01-S24FCA-00 (C262669) bottom-contact 24-pin FPC",
+      "severity": "error",
+      "rule": {
+        "type": "kicad_bom_value",
+        "designator": "J6",
+        "expected_comment": "AFC01-S24FCA-00",
+        "expected_lcsc": "C262669"
+      }
+    }
+  ],
+  "meta": {
+    "dimensions_mm": "104.5 x 67.6",
+    "layers": 4,
+    "led_count": 20,
+    "led_brightness_cap_pct": 35
+  },
+  "producer": {
+    "type": "kicad_pcba",
+    "bom_csv": "../../electronics/panel.csv",
+    "manifest_json": "../../electronics/manifest.json",
+    "designator_regex": "^(?!U_|B_)"
+  },
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 70
+        },
+        {
+          "qty": 100,
+          "unit": 15
+        },
+        {
+          "qty": 1000,
+          "unit": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inside Piaf · V13</title>
+  <link rel="stylesheet" href="/tour.css">
+</head>
+<body>
+  <header><strong>Piaf<span>.</span></strong><small>V13 &nbsp; / &nbsp; Hardware tour</small><a href="/">Engineering view ↗</a></header>
+  <main>
+    <section aria-label="Interactive assembly">
+      <div id="stage">
+        <canvas aria-label="Piaf 3D model. Drag to rotate and scroll to zoom."></canvas>
+        <div id="pins"></div>
+        <p id="status" role="status">Loading assembly…</p>
+      </div>
+      <footer>
+        <button id="spin" aria-pressed="false">▶ Rotate</button>
+        <button id="out" aria-label="Zoom out">−</button>
+        <button id="in" aria-label="Zoom in">+</button>
+        <button id="reset">Reset</button>
+        <small>Drag to orbit · Scroll to zoom</small>
+      </footer>
+    </section>
+    <aside>
+      <small id="counter">Piaf &nbsp; / &nbsp; V13</small>
+      <article aria-live="polite">
+        <h1>Inside Piaf</h1>
+        <p>Select a number on the model to see how each component fits inside the enclosure.</p>
+        <div id="spec"></div>
+      </article>
+      <nav aria-label="Components"></nav>
+    </aside>
+  </main>
+  <script type="module" src="/tour.js"></script>
+</body>
+</html>

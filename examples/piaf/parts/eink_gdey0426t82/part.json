@@ -1,0 +1,166 @@
+{
+  "id": "eink_gdey0426t82",
+  "name": "4.26\" E-Ink Panel (GDEY0426T82)",
+  "kind": "cots",
+  "category": "display",
+  "status": "ordered",
+  "unit": "pcs",
+  "mass_g": 12.4,
+  "model": {
+    "type": "composite",
+    "color": "#f0eee6",
+    "shapes": [
+      {
+        "label": "Rear TFT Glass Substrate (105.33 x 62.37 x 0.50 mm)",
+        "shape": "box",
+        "size": [
+          105.33,
+          0.5,
+          62.37
+        ],
+        "center": [
+          -2.81,
+          13.2,
+          39.68
+        ],
+        "rotation": [
+          -14.04,
+          0,
+          0
+        ],
+        "color": "#8fa8ba",
+        "roughness": 0.3
+      },
+      {
+        "label": "Front White FPL Layer (99.70 x 62.37 x 0.43 mm)",
+        "shape": "box",
+        "size": [
+          99.7,
+          0.43,
+          62.37
+        ],
+        "center": [
+          0,
+          12.75,
+          39.8
+        ],
+        "rotation": [
+          -14.04,
+          0,
+          0
+        ],
+        "color": "#f4f2ea",
+        "roughness": 0.85
+      },
+      {
+        "label": "Active Display Area (92.80 x 55.68 mm, 800x480)",
+        "shape": "box",
+        "size": [
+          92.8,
+          0.06,
+          55.68
+        ],
+        "center": [
+          0,
+          12.52,
+          39.85
+        ],
+        "rotation": [
+          -14.04,
+          0,
+          0
+        ],
+        "color": "#dcd9cf",
+        "roughness": 0.92
+      },
+      {
+        "label": "SSD1677 COG Driver IC (1.51 x 22.25 x 0.31 mm on 5.63 mm ledge)",
+        "shape": "box",
+        "size": [
+          1.51,
+          0.31,
+          22.25
+        ],
+        "center": [
+          -52.66,
+          12.81,
+          39.78
+        ],
+        "rotation": [
+          -14.04,
+          0,
+          0
+        ],
+        "color": "#22252b",
+        "roughness": 0.4
+      }
+    ]
+  },
+  "mpn": "GDEY0426T82",
+  "connectors": [
+    {
+      "id": "FPC_24P",
+      "family": "FPC-24P-0.5MM",
+      "gender": "fpc",
+      "pitch_mm": 0.5,
+      "pos": [
+        -55.48,
+        13.2,
+        39.68
+      ],
+      "exit_dir": [
+        -1,
+        0,
+        0
+      ],
+      "plug_keepout_mm": 1,
+      "pins": [
+        "NC",
+        "GDR",
+        "RESE",
+        "NC",
+        "VSH2",
+        "TSCL",
+        "TSDA",
+        "BS1",
+        "BUSY",
+        "RST",
+        "DC",
+        "CS",
+        "SCLK",
+        "MOSI",
+        "VDDIO",
+        "VCI",
+        "GND",
+        "VDD",
+        "VPP",
+        "VSH1",
+        "VGH",
+        "VSL",
+        "VGL",
+        "VCOM"
+      ]
+    }
+  ],
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 15
+        },
+        {
+          "qty": 100,
+          "unit": 10
+        },
+        {
+          "qty": 1000,
+          "unit": 8
+        }
+      ]
+    }
+  ]
+}

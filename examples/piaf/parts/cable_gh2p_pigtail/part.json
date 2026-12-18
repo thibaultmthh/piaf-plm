@@ -1,0 +1,37 @@
+{
+  "id": "cable_gh2p_pigtail",
+  "name": "JST-GH 2-Pin Single-Ended Silicone Pigtail (1.25 mm, 10 cm, 32 AWG)",
+  "kind": "cots",
+  "category": "cable",
+  "status": "ordered",
+  "unit": "pcs",
+  "mass_g": 0.8,
+  "invariants": [
+    {
+      "id": "GENUINE_GH125_LOCKING",
+      "description": "Must be genuine locking JST-GH 1.25 mm (GHR-02V-S compatible), NOT MX1.25 / Molex PicoBlade",
+      "severity": "error"
+    }
+  ],
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 0.06
+        },
+        {
+          "qty": 100,
+          "unit": 0.06
+        },
+        {
+          "qty": 1000,
+          "unit": 0.06
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+[
+  {
+    "id": "front_glass_bond",
+    "name": "Front Aluminum Bezel → 3M 300LSE → AG Cover Glass",
+    "step": 1,
+    "between": [
+      "enclosure_body_cnc_v13",
+      "ag_glass_07mm"
+    ],
+    "available_gap_mm": 0.15,
+    "require_compression": false,
+    "layers": [
+      {
+        "part_id": "adh_3m_300lse",
+        "label": "3M 300LSE perimeter (3 mm wide)",
+        "nominal_mm": 0.13,
+        "compressed_mm": 0.13
+      }
+    ]
+  },
+  {
+    "id": "eink_to_pcb_bond",
+    "name": "E-Ink Rear Glass -> 4x 3M 300LSE Border Tabs -> Kapton Insulator -> Motherboard B.Cu",
+    "step": 3,
+    "between": [
+      "eink_gdey0426t82",
+      "pcba_motherboard_v11"
+    ],
+    "available_gap_mm": 0.27,
+    "require_compression": false,
+    "layers": [
+      {
+        "part_id": "tape_kapton_50mm",
+        "label": "Kapton B.Cu insulation sheet",
+        "nominal_mm": 0.05,
+        "compressed_mm": 0.05
+      },
+      {
+        "part_id": "adh_3m_300lse",
+        "label": "4x 10x4 mm light corner border tabs (anti-slip XY retention)",
+        "nominal_mm": 0.13,
+        "compressed_mm": 0.13
+      }
+    ]
+  },
+  {
+    "id": "sen66_backplate_seal",
+    "name": "SEN66 Port Face → 2mm EVA Foam Seal → Backplate Grille",
+    "step": 6,
+    "between": [
+      "sen66_sensor",
+      "backplate_pcabs_v13"
+    ],
+    "available_gap_mm": 1.5,
+    "require_compression": true,
+    "max_compression_pct": 40,
+    "layers": [
+      {
+        "part_id": "foam_eva_2mm",
+        "label": "2mm single-sided black EVA foam (2.0 mm nominal -> 1.50 mm gap, 25% compression)",
+        "nominal_mm": 2,
+        "compressed_mm": 1.5
+      }
+    ]
+  },
+  {
+    "id": "pcb_to_midframe_eva",
+    "name": "Motherboard Bare FR4 -> 6x 1mm Single-Sided EVA Cushions (3 Back Supports + 3 L-Cheek Pads)",
+    "step": 4,
+    "between": [
+      "pcba_motherboard_v11",
+      "midframe_pcabs_v13"
+    ],
+    "available_gap_mm": 0.75,
+    "require_compression": true,
+    "max_compression_pct": 35,
+    "layers": [
+      {
+        "part_id": "foam_eva_1mm",
+        "label": "1mm single-sided EVA cushion (1.0 -> 0.75 mm, 25% compression)",
+        "nominal_mm": 1,
+        "compressed_mm": 0.75
+      }
+    ]
+  },
+  {
+    "id": "diffuser_light_seal_eva",
+    "name": "LED Diffuser Rear Flange -> 1mm Black EVA Light-Blocking Gasket -> Motherboard Front",
+    "step": 2,
+    "between": [
+      "diffuser_pmma_v13",
+      "pcba_motherboard_v11"
+    ],
+    "available_gap_mm": 1,
+    "require_compression": false,
+    "layers": [
+      {
+        "part_id": "foam_eva_1mm",
+        "label": "1mm single-sided black EVA light-blocking strip (1.0 mm nominal -> 1.0 mm gap)",
+        "nominal_mm": 1,
+        "compressed_mm": 1
+      }
+    ]
+  }
+]

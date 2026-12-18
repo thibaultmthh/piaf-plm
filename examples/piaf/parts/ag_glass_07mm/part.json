@@ -1,0 +1,52 @@
+{
+  "id": "ag_glass_07mm",
+  "name": "Acid-Etched Anti-Glare Cover Glass (102×62×0.7 mm)",
+  "kind": "cots",
+  "category": "display",
+  "status": "in_progress",
+  "unit": "pcs",
+  "mass_g": 10,
+  "model": {
+    "type": "primitive",
+    "shape": "box",
+    "size": [
+      102,
+      0.7,
+      62
+    ],
+    "center": [
+      0,
+      12.25,
+      39.92
+    ],
+    "rotation": [
+      -14.04,
+      0,
+      0
+    ],
+    "color": "#dce8f2",
+    "opacity": 0.35,
+    "roughness": 0.25
+  },
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 0.5
+        },
+        {
+          "qty": 100,
+          "unit": 0.5
+        },
+        {
+          "qty": 1000,
+          "unit": 0.5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "speaker_8r_1w",
+  "name": "Mini Flat BOX Speaker 8Ω 1W (25×20×4.0 mm, 2520BOX)",
+  "kind": "cots",
+  "category": "audio",
+  "status": "ordered",
+  "unit": "pcs",
+  "mass_g": 4,
+  "model": {
+    "type": "stl",
+    "path": "model.stl",
+    "color": "#26282e",
+    "roughness": 0.7
+  },
+  "mpn": "2520-8R-1W",
+  "connectors": [
+    {
+      "id": "LEADS",
+      "family": "JST-GH-2P",
+      "gender": "pad",
+      "pos": [
+        -27.5,
+        38.5,
+        49
+      ],
+      "exit_dir": [
+        1,
+        -0.4,
+        0
+      ],
+      "plug_keepout_mm": 3,
+      "pins": [
+        "SPK_P",
+        "SPK_N"
+      ]
+    }
+  ],
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 0.4
+        },
+        {
+          "qty": 100,
+          "unit": 0.3
+        },
+        {
+          "qty": 1000,
+          "unit": 0.2
+        }
+      ]
+    }
+  ]
+}

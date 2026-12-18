@@ -1,0 +1,26 @@
+{
+  "name": "piaf-plm",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency, AI-first, Git-versioned Hardware PLM framework with interactive 3D Explorer UI",
+  "scripts": {
+    "build": "node src/cli.ts build",
+    "verify": "node src/verify.ts",
+    "check": "node src/cli.ts check",
+    "bom": "node src/cli.ts bom",
+    "impact": "node src/cli.ts impact",
+    "query": "node src/cli.ts query",
+    "collisions": "node src/cli.ts collisions",
+    "wiring": "node src/cli.ts wiring",
+    "lcsc": "node src/cli.ts lcsc",
+    "sim": "node src/sim.ts stackups",
+    "sim:stackups": "node src/sim.ts stackups",
+    "serve": "node src/server.ts",
+    "test": "node --test tests/*.test.ts"
+  },
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24"
+  }
+}

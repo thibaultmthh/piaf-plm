@@ -1,0 +1,30 @@
+{
+  "id": "adh_3m_300lse",
+  "name": "3M 300LSE / 9495LE Double-Sided Tape (3 mm × 0.13 mm)",
+  "kind": "consumable",
+  "category": "adhesive",
+  "status": "ordered",
+  "unit": "mm",
+  "mpn": "3M-9495LE-3MM",
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 3e-05
+        },
+        {
+          "qty": 100,
+          "unit": 3e-05
+        },
+        {
+          "qty": 1000,
+          "unit": 3e-05
+        }
+      ]
+    }
+  ]
+}

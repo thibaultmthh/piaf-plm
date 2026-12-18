@@ -1,0 +1,37 @@
+{
+  "id": "cable_sh4p_10cm_1to1",
+  "name": "JST-SH 4-Pin 1-to-1 Straight Silicone Cable (10 cm)",
+  "kind": "cots",
+  "category": "cable",
+  "status": "ordered",
+  "unit": "pcs",
+  "mass_g": 1.2,
+  "invariants": [
+    {
+      "id": "SH4P_1TO1",
+      "description": "MUST be 1-to-1 straight-through (Qwiic standard); reversed 1->4 shorts GND->SCL and +3.3V->SDA on J10",
+      "severity": "error"
+    }
+  ],
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 0.2
+        },
+        {
+          "qty": 100,
+          "unit": 0.2
+        },
+        {
+          "qty": 1000,
+          "unit": 0.2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "pcba_buttons_v11",
+  "name": "3-Button Tactile Daughterboard PCBA (V11)",
+  "kind": "kicad_pcba",
+  "category": "electronics",
+  "rev": "V11",
+  "status": "ordered",
+  "unit": "pcs",
+  "mass_g": 3,
+  "material": "FR4 1.6 mm ENIG (panelized with motherboard)",
+  "model": {
+    "type": "stl",
+    "path": "model.stl",
+    "color": "#1d6b42",
+    "metalness": 0.2,
+    "roughness": 0.55
+  },
+  "connectors": [
+    {
+      "id": "B_J1",
+      "family": "JST-SH-4P",
+      "gender": "receptacle",
+      "pitch_mm": 1,
+      "pos": [
+        24.5,
+        34.5,
+        73.8
+      ],
+      "exit_dir": [
+        0,
+        1,
+        0
+      ],
+      "plug_keepout_mm": 4,
+      "pins": [
+        "GND",
+        "BTN_VIEW",
+        "BTN_LIGHT",
+        "BTN_ACTION"
+      ]
+    }
+  ],
+  "meta": {},
+  "producer": {
+    "type": "kicad_pcba",
+    "bom_csv": "../../electronics/panel.csv",
+    "manifest_json": "../../electronics/manifest.json",
+    "designator_regex": "^B_"
+  },
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 0
+        },
+        {
+          "qty": 100,
+          "unit": 0
+        },
+        {
+          "qty": 1000,
+          "unit": 0
+        }
+      ]
+    }
+  ]
+}

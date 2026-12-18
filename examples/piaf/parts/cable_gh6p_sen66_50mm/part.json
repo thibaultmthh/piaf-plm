@@ -1,0 +1,37 @@
+{
+  "id": "cable_gh6p_sen66_50mm",
+  "name": "JST-GH 6-Pin 1-to-1 Straight Silicone Cable (5 cm, SEN66)",
+  "kind": "cots",
+  "category": "cable",
+  "status": "in_progress",
+  "unit": "pcs",
+  "mass_g": 1.2,
+  "invariants": [
+    {
+      "id": "POLARITY_1TO1_SEN66",
+      "description": "MUST be 1-to-1 straight-through (NOT reversed) or I2C SDA/SCL swap silently breaks SEN66 communication",
+      "severity": "error"
+    }
+  ],
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 0.6
+        },
+        {
+          "qty": 100,
+          "unit": 0.2
+        },
+        {
+          "qty": 1000,
+          "unit": 0.2
+        }
+      ]
+    }
+  ]
+}

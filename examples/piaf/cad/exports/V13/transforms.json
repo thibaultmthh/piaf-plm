@@ -1,0 +1,120 @@
+{
+  "rev": "V13",
+  "instances": {
+    "btn_cap_view": {
+      "position": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "btn_cap_light": {
+      "position": [
+        15.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "btn_cap_action": {
+      "position": [
+        34.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "screw_bl": {
+      "position": [
+        -49.0,
+        42.5,
+        5.5
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "screw_br": {
+      "position": [
+        49.0,
+        42.5,
+        5.5
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "screw_tl": {
+      "position": [
+        -54.5,
+        42.5,
+        74.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "screw_tr": {
+      "position": [
+        54.5,
+        42.5,
+        74.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "foot_left": {
+      "position": [
+        -32.0,
+        23.0,
+        -0.75
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "foot_right": {
+      "position": [
+        32.0,
+        23.0,
+        -0.75
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "gaps": {
+    "front_glass_bond": 0.15,
+    "eink_to_pcb_bond": 0.27,
+    "sen66_backplate_seal": 1.5,
+    "pcb_to_midframe_eva": 0.75,
+    "diffuser_light_seal_eva": 1.0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "button_cap_orange_cnc_v13",
+  "name": "CNC Tactile Button Cap — Orange (6061-T6 Orange Anodized)",
+  "kind": "cad_code",
+  "category": "enclosure",
+  "rev": "V13",
+  "status": "ordered",
+  "unit": "pcs",
+  "mass_g": 1.8,
+  "material": "Aluminum 6061-T6, 180# bead-blasted & orange anodized (Pantone 021C / 165C)",
+  "model": {
+    "type": "stl",
+    "path": "model.stl",
+    "color": "#ea580c",
+    "metalness": 0.72,
+    "roughness": 0.3
+  },
+  "invariants": [
+    {
+      "id": "MODEL_EXISTS",
+      "description": "Viewer mesh must exist",
+      "severity": "error",
+      "rule": {
+        "type": "file_exists",
+        "path": "model.stl"
+      }
+    }
+  ],
+  "meta": {
+    "blast_grit": "180#",
+    "finish": "Orange anodized (separate dye bath)",
+    "pantone_ref": "Pantone 021C / 165C",
+    "color_hex": "#ea580c",
+    "buttons": [
+      "ACTION"
+    ]
+  },
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 3
+        },
+        {
+          "qty": 100,
+          "unit": 0.5
+        },
+        {
+          "qty": 1000,
+          "unit": 0.5
+        }
+      ]
+    }
+  ]
+}

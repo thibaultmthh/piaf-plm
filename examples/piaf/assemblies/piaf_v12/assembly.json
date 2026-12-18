@@ -1,0 +1,11 @@
+{
+  "id": "piaf_v12",
+  "name": "Piaf Air Quality Monitor (V12 Historical)",
+  "rev": "V12",
+  "status": "locked",
+  "description": "Historical V12 CNC enclosure paired with V11 PCBA — kept frozen for side-by-side comparison with V13.",
+  "extends": "piaf_v13",
+  "replace_parts": {
+    "enclosure_body_cnc_v13": "enclosure_body_cnc_v12"
+  }
+}

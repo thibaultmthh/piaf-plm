@@ -1,0 +1,123 @@
+{
+  "orders": [
+    {
+      "id": "DEMO-01",
+      "date": "2025-01-01",
+      "batch": "demo",
+      "vendor": "Example A",
+      "currency": "EUR",
+      "status": "received",
+      "items": [
+        {
+          "part_id": "sen66_sensor",
+          "qty": 1,
+          "unit_price": 55
+        }
+      ],
+      "total_paid": 55,
+      "notes": "Fictional example."
+    },
+    {
+      "id": "DEMO-02",
+      "date": "2025-01-02",
+      "batch": "demo",
+      "vendor": "Example A",
+      "currency": "EUR",
+      "status": "received",
+      "items": [
+        {
+          "part_id": "pcba_motherboard_v11",
+          "qty": 1,
+          "unit_price": 70
+        }
+      ],
+      "total_paid": 70,
+      "notes": "Fictional example."
+    },
+    {
+      "id": "DEMO-03",
+      "date": "2025-01-03",
+      "batch": "demo",
+      "vendor": "Example A",
+      "currency": "EUR",
+      "status": "received",
+      "items": [
+        {
+          "part_id": "eink_gdey0426t82",
+          "qty": 1,
+          "unit_price": 15
+        }
+      ],
+      "total_paid": 15,
+      "notes": "Fictional example."
+    },
+    {
+      "id": "DEMO-04",
+      "date": "2025-01-04",
+      "batch": "demo",
+      "vendor": "Example A",
+      "currency": "EUR",
+      "status": "received",
+      "items": [
+        {
+          "part_id": "speaker_8r_1w",
+          "qty": 1,
+          "unit_price": 0.4
+        }
+      ],
+      "total_paid": 0.4,
+      "notes": "Fictional example."
+    },
+    {
+      "id": "DEMO-05",
+      "date": "2025-01-05",
+      "batch": "demo",
+      "vendor": "Example A",
+      "currency": "EUR",
+      "status": "received",
+      "items": [
+        {
+          "part_id": "enclosure_body_cnc_v13",
+          "qty": 1,
+          "unit_price": 65
+        }
+      ],
+      "total_paid": 65,
+      "notes": "Fictional example."
+    },
+    {
+      "id": "DEMO-06",
+      "date": "2025-01-06",
+      "batch": "demo",
+      "vendor": "Example A",
+      "currency": "EUR",
+      "status": "received",
+      "items": [
+        {
+          "part_id": "antenna_fpc_24g",
+          "qty": 1,
+          "unit_price": 0.1
+        }
+      ],
+      "total_paid": 0.1,
+      "notes": "Fictional example."
+    },
+    {
+      "id": "DEMO-07",
+      "date": "2025-01-07",
+      "batch": "demo",
+      "vendor": "Example A",
+      "currency": "EUR",
+      "status": "received",
+      "items": [
+        {
+          "part_id": "als_qwiic_veml7700",
+          "qty": 1,
+          "unit_price": 1.5
+        }
+      ],
+      "total_paid": 1.5,
+      "notes": "Fictional example."
+    }
+  ]
+}

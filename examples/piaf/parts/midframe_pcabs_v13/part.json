@@ -1,0 +1,39 @@
+{
+  "id": "midframe_pcabs_v13",
+  "name": "Internal Monobloc Midframe (PC/ABS)",
+  "kind": "cad_code",
+  "category": "enclosure",
+  "rev": "V13",
+  "status": "locked",
+  "unit": "pcs",
+  "mass_g": 18.8,
+  "material": "PC/ABS",
+  "model": {
+    "type": "stl",
+    "path": "model.stl",
+    "color": "#525866",
+    "metalness": 0.05,
+    "roughness": 0.78
+  },
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 5
+        },
+        {
+          "qty": 100,
+          "unit": 2.0
+        },
+        {
+          "qty": 1000,
+          "unit": 2.0
+        }
+      ]
+    }
+  ]
+}

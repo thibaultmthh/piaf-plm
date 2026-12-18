@@ -1,0 +1,70 @@
+{
+  "id": "enclosure_body_cnc_v12",
+  "name": "Piaf V12 CNC Aluminum Body (Historical)",
+  "kind": "cad_code",
+  "category": "enclosure",
+  "rev": "V12",
+  "status": "deprecated",
+  "unit": "pcs",
+  "mass_g": 186,
+  "material": "Aluminum 6061-T6 (V12 historical revision)",
+  "model": {
+    "type": "stl",
+    "path": "model.stl",
+    "color": "#c8ccd4",
+    "metalness": 0.72,
+    "roughness": 0.36
+  },
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 65
+        },
+        {
+          "qty": 100,
+          "unit": 30
+        },
+        {
+          "qty": 1000,
+          "unit": 20
+        }
+      ]
+    },
+    {
+      "vendor": "Example B",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 100
+        },
+        {
+          "qty": 100,
+          "unit": 20
+        },
+        {
+          "qty": 1000,
+          "unit": 15
+        }
+      ]
+    },
+    {
+      "vendor": "Example Print",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 5
+        }
+      ],
+      "role": "dev_proto"
+    }
+  ]
+}

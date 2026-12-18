@@ -1,0 +1,29 @@
+{
+  "id": "tape_kapton_50mm",
+  "name": "Kapton Polyimide Insulating Tape (50 mm × 0.05 mm)",
+  "kind": "consumable",
+  "category": "adhesive",
+  "status": "ordered",
+  "unit": "mm",
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 7e-05
+        },
+        {
+          "qty": 100,
+          "unit": 7e-05
+        },
+        {
+          "qty": 1000,
+          "unit": 7e-05
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "backplate_pcabs_v13",
+  "name": "Rear RF-Transparent Backplate (PC/ABS)",
+  "kind": "cad_code",
+  "category": "enclosure",
+  "rev": "V13",
+  "status": "locked",
+  "unit": "pcs",
+  "mass_g": 22,
+  "material": "PC/ABS matte charcoal",
+  "model": {
+    "type": "stl",
+    "path": "model.stl",
+    "color": "#343840",
+    "metalness": 0.08,
+    "roughness": 0.72
+  },
+  "pricing": [
+    {
+      "vendor": "Example A",
+      "currency": "EUR",
+      "confidence": "estimate",
+      "tiers": [
+        {
+          "qty": 1,
+          "unit": 4
+        },
+        {
+          "qty": 100,
+          "unit": 1.5
+        },
+        {
+          "qty": 1000,
+          "unit": 1.5
+        }
+      ]
+    }
+  ]
+}
